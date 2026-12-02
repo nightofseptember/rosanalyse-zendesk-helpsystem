@@ -37,17 +37,11 @@ Konsekvens
 5. Svært Alvorlig
 
 *Du finner utdypelsen av hva hvert steg av konsekvensne på attlasian
-
---
 ![alt text](image.png)
 
 
-Under her skal jeg gå gjennom risikoer, konsekvenser og tiltak.
+ROS - Risiko Analysen er under her.
 ---
-Ved helpdesk system kan man sende en sak til X-team som skal håndtere det også svarer X-team tilbake til Y-Bruker.
-
-1. Første risikoen er sensitiv informasjon som blir delt til X-team hvor de ikke trenger å vite det.
-
 
 | Risko  | Konsekvens| Tiltak for å unngå       | # |
 |--------|-----------|--------------------------|--------|
