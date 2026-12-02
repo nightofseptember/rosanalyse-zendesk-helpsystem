@@ -6,7 +6,7 @@ I denne ROS analysen bruker vi 5-Punktskala for sannsynlighet og konsekvens på 
 
 I tilleg viser jeg fram gradene og forklaringen av dem i utgangspunktet at de som leser denne kanskje ikke har vært borti SSB sin ROS.
 
-Sannsynelighet
+Sannsynlighet
 -
 Meget liten
 Mindre enn 10 % sannsynlig og/eller inntreffer hvert 5. år eller sjeldnere
@@ -37,6 +37,9 @@ Konsekvens
 5. Svært Alvorlig
 
 *Du finner utdypelsen av hva hvert steg av konsekvensne på attlasian
+
+Metode/Skala
+-
 ![alt text](image.png)
 Konsekvens * Sannsynlighet = Risiko
 
@@ -51,13 +54,15 @@ ROS - Risiko Analysen er under her.
 |Aktør får tak i en zendesk konto|Aktøren kan sende ut Rats, Progammer og annet til brukere ved å late som at de er IT-KS / Annet|Sikkerhetskontroll, 2fa, streng passord krav|**3**|
 | | | | |
 
+Risikovurdering
+-
 |#| Sannsynlighet | Konsekvens | K*S = Risiko |
 |--|---|---|-----|
 | **1** | 2 | 2/1 | 4/2 (Moderat/akseptabel)|
 | **2** | 1 | 2 | 2 (Aksetabelt)|
 | **3** | 1 | 4/3 | 4/3 (Moderat/Akseptabelt) |
 
-Forklaring og begrunnelse av sannsynlighet og konsekvens.
+Forklaring og begrunnelse av sannsynlighet og konsekvens og eventuelle tiltak.
 --
 
 **1**. har sannsynlighet på 3 siden det har god sjanse at det skjer hvis en Ansatt trenger biståelse og risiko på 2 siden det er bare annen ansatte som ser det på zendesk systemene derfor 1/2, og epostene til zendesk går gjennom HTTPS via nettside eller via eget? epost tjenste i outlook.
