@@ -56,7 +56,7 @@ ROS - Risiko Analysen er under her.
 | 2 | 1 | 2 | Grønn |
 | 3 | 1 | 4/3 | Rødt/Gul |
 
-Konklusjon
+Forklaring og begrunnelse av farge, sannsynlighet og konsekvens.
 --
 
 1. har sannsynlighet på 3 siden det har god sjanse at det skjer hvis en  Ansatt trenger biståelse og risiko på 2 siden det er bare en annen ansatte som ser det på zendesk systemene, og epostene til zendesk går gjennom HTTPS via nettside eller via eget? epost tjenste i outlook, derfor Lys Gul.
@@ -64,3 +64,8 @@ Konklusjon
 2. Har sannsylighet på 1 siden det er vanligvis driftet fra ekstern, og konsekvens på 2 siden hvis pureservice går ned stanser det ikke drift av våre servere, bare hovedsakelig kundeservice, det kan lett bli erstattet med å sende en melding til kundeservice eller gå opp fysisk, derfor Grønn.
 
 3. Har sannsynlighet på 1 ettersom sjanse for at det skjer er liten siden en konto er sikret via 2FA, og minimum passord. konsekvensen er høy siden en aktør kan finne fram data, informasjon, diverse filer fra gamle saker i zendesk systemet, derfor Rødt/Gul.
+
+Konklusjon
+---
+
+Man ser at 2 trenger man ikke forsåvidt å gjøre noe med, 1 må man ha i bakhodet, og 3 spørs på hva man tenker konsekvensen kan være på må strammes litt mere inn ettersom konsekvensen kan bli høy av hva slags informasjon en aktør kan finne frem.
