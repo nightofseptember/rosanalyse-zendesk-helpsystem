@@ -60,11 +60,11 @@ ROS - Risiko Analysen er under her.
 Forklaring og begrunnelse av sannsynlighet og konsekvens.
 --
 
-1. har sannsynlighet på 3 siden det har god sjanse at det skjer hvis en Ansatt trenger biståelse og risiko på 2 siden det er bare annen ansatte som ser det på zendesk systemene derfor 1/2, og epostene til zendesk går gjennom HTTPS via nettside eller via eget? epost tjenste i outlook.
+**1**. har sannsynlighet på 3 siden det har god sjanse at det skjer hvis en Ansatt trenger biståelse og risiko på 2 siden det er bare annen ansatte som ser det på zendesk systemene derfor 1/2, og epostene til zendesk går gjennom HTTPS via nettside eller via eget? epost tjenste i outlook.
 
-2. Har sannsylighet på 1 siden det er vanligvis driftet fra ekstern, og konsekvens på 2 siden hvis pureservice går ned stanser det ikke drift av våre servere, bare hovedsakelig kundeservice, det kan lett bli erstattet med å sende en melding til kundeservice eller gå opp fysisk.
+**2**. Har sannsylighet på 1 siden det er vanligvis driftet fra ekstern, og konsekvens på 2 siden hvis pureservice går ned stanser det ikke drift av våre servere, bare hovedsakelig kundeservice, det kan lett bli erstattet med å sende en melding til kundeservice eller gå opp fysisk.
 
-3. Har sannsynlighet på 1 ettersom sjanse for at det skjer er liten siden en konto er sikret via 2FA, og minimum passord. konsekvensen er høy siden en aktør kan finne fram data, informasjon, diverse filer fra gamle saker i zendesk systemet.
+**3**. Har sannsynlighet på 1 ettersom sjanse for at det skjer er liten siden en konto er sikret via 2FA, og minimum passord. konsekvensen er høy siden en aktør kan finne fram data, informasjon, diverse filer fra gamle saker i zendesk systemet.
 
 Konklusjon
 ---
