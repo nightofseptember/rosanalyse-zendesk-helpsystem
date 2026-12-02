@@ -62,7 +62,8 @@ Risikovurdering
 | **2** | 1 | 2 | 2 (Aksetabelt)|
 | **3** | 1 | 4/3 | 4/3 (Moderat/Akseptabelt) |
 
-Forklaring og begrunnelse av sannsynlighet og konsekvens og eventuelle tiltak.
+
+Forklaring og begrunnelse av sannsynlighet og konsekvens.
 --
 
 **1**. har sannsynlighet på 3 siden det har god sjanse at det skjer hvis en Ansatt trenger biståelse og risiko på 2 siden det er bare annen ansatte som ser det på zendesk systemene derfor 1/2, og epostene til zendesk går gjennom HTTPS via nettside eller via eget? epost tjenste i outlook.
@@ -74,7 +75,7 @@ Forklaring og begrunnelse av sannsynlighet og konsekvens og eventuelle tiltak.
 Konklusjon
 ---
 
-Man ser de som må håndteres hvis konsekvensen øker er 1 og 3 som må håndteres først.
+Risikoen er generelt lav men man ser at 1# og 3# men hvis konsekvensen økes så må de eventuelt bli håndtert.
 
 
 - **1**; Realistisk sett så er konsekvensen på **1**, trolig bare 1 ettersom det er bare en annen ansatt som ser på det. 
